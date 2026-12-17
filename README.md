@@ -580,12 +580,12 @@ dotnet run --project src/AboveTheCanopy
 ```
 
 ### Online
-**https://metadata-team-member.github.io/AboveTheCanopy/**
+**https://canopy.proteastar.com/**
 
 Right now the site is served from the `gh-pages` branch, which holds the published `wwwroot` output.
 To publish automatically on every push to `main`, move `deploy/pages.yml` to `.github/workflows/pages.yml`
 (pushing workflow files needs a token with the `workflow` scope), then set **Settings → Pages → Source** to **GitHub Actions**.
-The workflow publishes the app, sets `<base href="/AboveTheCanopy/">`, and adds `.nojekyll` and a `404.html`.
+The workflow publishes the app (keeping `<base href="/" />`, because the site is served at the root of canopy.proteastar.com) and adds `.nojekyll` and a `404.html`.
 
 ## How it's built
 
