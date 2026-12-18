@@ -246,7 +246,7 @@ var e=!1;const t=async()=>WebAssembly.validate(new Uint8Array([0,97,115,109,1,0,
       {
         "virtualPath": "AboveTheCanopy.wasm",
         "name": "AboveTheCanopy.tr0ikrzsn4.wasm",
-        "hash": "sha256-aeRRMVa+1fotM0K5fUBBOsHMi8+dWuq0tCGN1RH0RfE=",
+        "hash": "sha256-bDm4FgKqC1qcpAuDy0kCGSpOKOChkU+cr0/DKecwHI4=",
         "cache": "force-cache"
       }
     ]
